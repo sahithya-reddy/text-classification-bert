@@ -1,2 +1,2 @@
 # text-classification-bert
-Text classification using BERT and Hugging Face Transformers.
+Text classification using BERT
