@@ -1,0 +1,9 @@
+tensorflow
+tensorflow-text
+tensorflow-hub
+pandas
+numpy
+scikit-learn
+matplotlib
+seaborn
+jupyter
